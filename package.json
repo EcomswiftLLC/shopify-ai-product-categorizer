@@ -1,0 +1,17 @@
+{
+  "name": "shopify-ai-product-categorizer",
+  "version": "1.0.0",
+  "description": "Find Shopify products with no product category, have Claude choose one from Shopify's own taxonomy into a review CSV, and apply only the rows you approve.",
+  "main": "src/index.js",
+  "bin": { "aipc": "bin/aipc.js" },
+  "files": ["src", "bin", "examples", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["shopify", "product-taxonomy", "product-category", "claude", "anthropic", "ai", "shopify-admin-api", "ecommerce"],
+  "license": "MIT",
+  "author": "Ecom Swift LLC <support@ecomswiftllc.com>",
+  "homepage": "https://github.com/EcomswiftLLC/shopify-ai-product-categorizer",
+  "repository": { "type": "git", "url": "git+https://github.com/EcomswiftLLC/shopify-ai-product-categorizer.git" },
+  "bugs": { "url": "https://github.com/EcomswiftLLC/shopify-ai-product-categorizer/issues" },
+  "dependencies": { "@anthropic-ai/sdk": "^1.8.0" }
+}

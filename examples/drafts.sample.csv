@@ -1,0 +1,4 @@
+product_id,handle,title,current_category_id,current_category,proposed_category_id,proposed_category,confidence,notes,approve
+gid://shopify/Product/1001,canvas-tote,Canvas Tote Bag,,,gid://shopify/TaxonomyCategory/lb-13,Luggage & Bags > Tote Bags,high,The title and description both call it a tote bag.,yes
+gid://shopify/Product/1002,ceramic-mug,Stoneware Mug 350 ml,,,gid://shopify/TaxonomyCategory/hg-11-10-5-5,Home & Garden > Kitchen & Dining > Tableware > Drinkware > Mugs,high,Described as a stoneware drinking mug.,
+gid://shopify/Product/1003,mystery-box,The Winter Box,,,,,,no candidate fits: The description does not say what is in the box.,
